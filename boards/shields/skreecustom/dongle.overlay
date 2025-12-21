@@ -1,5 +1,5 @@
 #include <dt-bindings/zmk/matrix_transform.h>
-#include "xiao3.dtsi" 
+#include "skreecustom.dtsi" 
 
 &kscan0 {
     col-gpios           // Col1-7 1.03 1.14 1.05 1.13 1.07 1.12 0.16 
